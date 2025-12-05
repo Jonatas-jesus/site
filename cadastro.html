@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>Cadastro</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Cadastro</h1>
+    <form id="cadastroForm">
+      <input type="text" id="nome" placeholder="Nome completo" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <input type="text" id="endereço" placeholder="endereço" required>
+      <input type="text" id="bairro" placeholder="bairro" required>
+      <input type="text" id="cpf" placeholder="CPF" required>
+      <input type="text" id="telefone" placeholder="Telefone" required>
+      <input type="password" id="senha" placeholder="Senha" required>
+      <input type="password" id="confirmarSenha" placeholder="Confirmar Senha" required>
+      <button type="submit">Cadastrar</button>
+    </form>
+    <p>Já tem uma conta? <a href="login.html">Faça login</a></p>
+    <p id="mensagemCadastro" class="mensagem"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
